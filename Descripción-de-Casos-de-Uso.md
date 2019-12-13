@@ -9,7 +9,7 @@
 | Pos Condiciones | El conductor o el socio conocen los espacios disponibles |
 
 
-| ** Nombre de Caso de Uso** | **Autorizar Recoleta de Datos** |
+| **Nombre de Caso de Uso** | **Autorizar Recoleta de Datos** |
 | ------------- | ------------- |
 | Objetivo  | Recolectar todos los datos que se puedan obtener según el canal de información  |
 | Descripción  | El conductor autoriza compartir la información que se pueda obtener por el canal de comunicación con el sistema  |
