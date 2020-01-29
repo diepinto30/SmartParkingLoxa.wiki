@@ -1,6 +1,6 @@
 ## Diagrama de dominio 
 
-El diagrama de dominio es un modelo conceptual de todos los temas relacionados con el problema específico. En este diagrama se describe las distintas entidades, papeles y relaciones, además de las restricciones que rigen el dominio del problema.
+El diagrama de dominio es un modelo conceptual de todos los temas relacionados con el problema específico. En este diagrama se describe las distintas entidades, papeles, relaciones y las restricciones.
 
 El modelo de dominio también identifica las relaciones entre todas las entidades del problema, y comúnmente identifica sus atributos.
 
