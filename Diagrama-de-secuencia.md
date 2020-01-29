@@ -1,4 +1,4 @@
-# Conocimiento previo
+## Conocimiento previo
 
 Se tiene que tener encuentra que el objetivo es representar el intercambio de mensajes entre los distintos objetos del sistema para cumplir con una funcionalidad. Define, por tanto, el comportamiento dinámico del sistema de información.
 
