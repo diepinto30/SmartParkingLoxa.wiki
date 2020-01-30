@@ -14,4 +14,19 @@ Los beneficios del uso de patrones son los siguientes:
 
 ## Patrones usados para el proyecto
 
+### Patron Singleton (Creación)
+La idea del patrón Singleton es proveer un mecanismo para limitar el número de instancias de una clase. Por lo tanto el mismo objeto es siempre compartido por distintas partes del código. 
+
+En este caso en el proyecto fue aplicado en la clases `UbicacionParqueo`.
+
+### Patron Decorator (estructural)
+Permite añadir responsabilidades a objetos concretos de forma dinámica. Los decoradores ofrecen una alternativa más flexible que la herencia para extender las funcionalidades.
+
+En este caso en la clase `ServicioDecorator`.
+
+### Patron Mediator (Comportamiento)
+Un Mediator es un patrón de diseño que define un objeto que hace de procesador central, coordinando las relaciones entre sus asociados o participantes. Permite la interacción de varios objetos, sin generar acoples fuertes en esas relaciones. Todos los objetos se comunican con un mediador y es éste quién realiza la comunicación con el resto.
+
+En este caso en la clase `PagoMediator`.
+
 
